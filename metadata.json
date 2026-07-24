@@ -1,0 +1,6 @@
+{
+  "name": "KamranTube",
+  "description": "A production-grade short-video platform featuring AI recommendation feeds, live streaming, video creator tools, monetization, messaging, and community features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
